@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="session" content="__NONCE__"><title>GhostDataset · Synthetic data studio</title>
+<link href="/style.css" rel="stylesheet"><script src="/ui.js" defer></script></head><body>
+<header><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M6 31V15a12 12 0 1 1 24 0v16l-6-5-6 5-6-5zM14 14v3M22 14v3"/></svg><b>GhostDataset</b><small>Synthetic data studio</small><span class="grow"></span>
+<button class="quiet" id="history" >History</button><button id="export" hidden>Export JSON</button></header>
+<div role="alert" id="error"></div><main><h1>Build a dataset that fights back.</h1><p>Stress-test a classifier with reproducible distribution shifts. Everything here is synthetic.</p>
+<div class="grid"><aside><h2>Generator</h2><label>Number of records<input id="n" type="number"></label><label>Seed<input type="number" id="seed"></label><div id="controls"></div><div class="line"><button id="create">Generate</button><button class="quiet" id="reset">Reset</button></div></aside><section id="output"></section></div></main>
+<footer>Mudassir Abbas &nbsp; / &nbsp; GhostDataset &nbsp; · &nbsp; Up to 60 results saved on this device. Manage them in History.</footer>
+<dialog id="drawer"><div class="line"><h2 class="grow">Local history</h2><button id="close" class="quiet">Close</button></div><div id="jobs"></div></dialog></body></html>
